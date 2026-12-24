@@ -1,0 +1,5 @@
+name: NEXGUARD
+version: '0.1.0'
+main: io.github.hinata_hyuga_star.nexguard.NexGuardPlugin
+api-version: '26.3'
+description: Minecraft server security and player analytics plugin
